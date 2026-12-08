@@ -164,8 +164,8 @@
     "LatestVersion": {
       "MajorVersion": 1,
       "MinorVersion": 0,
-      "PatchVersion": 48,
-      "ReleaseDate": "2026-11-25T17:02:11.49",
+      "PatchVersion": 49,
+      "ReleaseDate": "2026-12-08T17:35:01.4628935+01:00",
       "ToolExecutable": "IGCSClient.exe"
     }
   },
@@ -215,8 +215,8 @@
     "LatestVersion": {
       "MajorVersion": 1,
       "MinorVersion": 0,
-      "PatchVersion": 9,
-      "ReleaseDate": "2026-11-17T10:18:28.027",
+      "PatchVersion": 10,
+      "ReleaseDate": "2026-12-07T10:56:47.4",
       "ToolExecutable": "IGCSClient.exe"
     }
   },
